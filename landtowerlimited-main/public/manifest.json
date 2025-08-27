@@ -1,0 +1,42 @@
+{
+  "theme_color": "#CEAA64",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": ".",
+  "name": "Land Tower Limited",
+  "short_name": "Land Tower Limited",
+  "description": "Land Tower LTD (RC: 1930480) is a reliable contracting engineering company that is known for building 'State of the art' residential buildings as well as private and public sectors projects from inception. Our success and reputation today are built up on honesty, deep trust and consistency in the delivery of quality projects. Our paramount objective is our utmost client satisfaction.",
+  "icons": [
+      {
+        "src": "/icon/landtowerlimited-icon-maskable-192x192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "/icon/landtowerlimited-icon-192x192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "/icon/landtowerlimited-icon-256x256.png",
+        "sizes": "256x256",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "/icon/landtowerlimited-icon-384x384.png",
+        "sizes": "384x384",
+        "type": "image/png",
+        "purpose": "maskable"
+      },
+      {
+        "src": "/icon/landtowerlimited-icon-512x512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "maskable"
+      }
+  ]
+}
